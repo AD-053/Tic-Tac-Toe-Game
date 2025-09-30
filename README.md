@@ -80,33 +80,6 @@ The game checks for victories in 8 possible patterns:
 | Reset Game | Clear board and restart current game |
 | New Game | Start fresh game after someone wins |
 
-## 🔧 Customization
-
-You can easily customize the game by modifying:
-
-- **Colors**: Change player colors in `app.js` and `style.css`
-- **Grid Size**: Currently 3x3, but logic can be extended
-- **Styling**: Modify button sizes, colors, and effects in `style.css`
-- **Animations**: Add CSS transitions for smoother interactions
-
-## 🐛 Known Issues
-
-- None currently reported
-
-## 🤝 Contributing
-
-Feel free to fork this project and submit pull requests for any improvements:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/improvement`)
-3. Commit your changes (`git commit -am 'Add new feature'`)
-4. Push to the branch (`git push origin feature/improvement`)
-5. Create a Pull Request
-
-## 📝 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
 ## 🎯 Future Enhancements
 
 Potential improvements for future versions:
@@ -117,11 +90,5 @@ Potential improvements for future versions:
 - [ ] Sound effects
 - [ ] Mobile touch improvements
 - [ ] Online multiplayer capability
-
-## 📞 Contact
-
-If you have any questions or suggestions, feel free to reach out!
-
----
 
 **Enjoy playing Tic-Tac-Toe! 🎉**
